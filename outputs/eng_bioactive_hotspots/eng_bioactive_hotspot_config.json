@@ -1,0 +1,48 @@
+{
+  "strategy": "bioactive_site_guided_not_md_contact_frequency",
+  "input_pdb": "targets/eng/target_clean.pdb",
+  "eng_chain": "A",
+  "bmp9_chain": "B",
+  "cutoff_angstrom": 4.5,
+  "native_contact_residues": [
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    277,
+    279,
+    281,
+    282,
+    285,
+    287,
+    306
+  ],
+  "manual_functional_residues": [
+    268,
+    270,
+    271,
+    278,
+    282
+  ],
+  "missing_manual_residues": [],
+  "final_hotspot_residues": [
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    277,
+    278,
+    279,
+    281,
+    282,
+    285,
+    287,
+    306
+  ]
+}

@@ -1,0 +1,205 @@
+[
+  {
+    "eng_residue": "A266",
+    "eng_resname": "ASN",
+    "bmp9_residue": "B97",
+    "bmp9_resname": "TYR",
+    "min_distance": 2.877
+  },
+  {
+    "eng_residue": "A267",
+    "eng_resname": "HIS",
+    "bmp9_residue": "B97",
+    "bmp9_resname": "TYR",
+    "min_distance": 3.439
+  },
+  {
+    "eng_residue": "A268",
+    "eng_resname": "ASN",
+    "bmp9_residue": "B95",
+    "bmp9_resname": "LEU",
+    "min_distance": 3.545
+  },
+  {
+    "eng_residue": "A268",
+    "eng_resname": "ASN",
+    "bmp9_residue": "B96",
+    "bmp9_resname": "LYS",
+    "min_distance": 3.37
+  },
+  {
+    "eng_residue": "A268",
+    "eng_resname": "ASN",
+    "bmp9_residue": "B97",
+    "bmp9_resname": "TYR",
+    "min_distance": 3.476
+  },
+  {
+    "eng_residue": "A269",
+    "eng_resname": "MET",
+    "bmp9_residue": "B93",
+    "bmp9_resname": "PRO",
+    "min_distance": 4.383
+  },
+  {
+    "eng_residue": "A269",
+    "eng_resname": "MET",
+    "bmp9_residue": "B94",
+    "bmp9_resname": "THR",
+    "min_distance": 4.11
+  },
+  {
+    "eng_residue": "A269",
+    "eng_resname": "MET",
+    "bmp9_residue": "B95",
+    "bmp9_resname": "LEU",
+    "min_distance": 2.928
+  },
+  {
+    "eng_residue": "A270",
+    "eng_resname": "GLN",
+    "bmp9_residue": "B88",
+    "bmp9_resname": "ASP",
+    "min_distance": 3.675
+  },
+  {
+    "eng_residue": "A270",
+    "eng_resname": "GLN",
+    "bmp9_residue": "B92",
+    "bmp9_resname": "VAL",
+    "min_distance": 3.003
+  },
+  {
+    "eng_residue": "A270",
+    "eng_resname": "GLN",
+    "bmp9_residue": "B93",
+    "bmp9_resname": "PRO",
+    "min_distance": 3.835
+  },
+  {
+    "eng_residue": "A270",
+    "eng_resname": "GLN",
+    "bmp9_residue": "B94",
+    "bmp9_resname": "THR",
+    "min_distance": 2.502
+  },
+  {
+    "eng_residue": "A270",
+    "eng_resname": "GLN",
+    "bmp9_residue": "B95",
+    "bmp9_resname": "LEU",
+    "min_distance": 4.285
+  },
+  {
+    "eng_residue": "A271",
+    "eng_resname": "ILE",
+    "bmp9_residue": "B92",
+    "bmp9_resname": "VAL",
+    "min_distance": 4.239
+  },
+  {
+    "eng_residue": "A271",
+    "eng_resname": "ILE",
+    "bmp9_residue": "B93",
+    "bmp9_resname": "PRO",
+    "min_distance": 3.22
+  },
+  {
+    "eng_residue": "A272",
+    "eng_resname": "TRP",
+    "bmp9_residue": "B91",
+    "bmp9_resname": "GLY",
+    "min_distance": 4.173
+  },
+  {
+    "eng_residue": "A272",
+    "eng_resname": "TRP",
+    "bmp9_residue": "B93",
+    "bmp9_resname": "PRO",
+    "min_distance": 3.808
+  },
+  {
+    "eng_residue": "A277",
+    "eng_resname": "TYR",
+    "bmp9_residue": "B85",
+    "bmp9_resname": "LEU",
+    "min_distance": 3.749
+  },
+  {
+    "eng_residue": "A277",
+    "eng_resname": "TYR",
+    "bmp9_residue": "B93",
+    "bmp9_resname": "PRO",
+    "min_distance": 3.783
+  },
+  {
+    "eng_residue": "A279",
+    "eng_resname": "PHE",
+    "bmp9_residue": "B95",
+    "bmp9_resname": "LEU",
+    "min_distance": 4.168
+  },
+  {
+    "eng_residue": "A281",
+    "eng_resname": "ILE",
+    "bmp9_residue": "B83",
+    "bmp9_resname": "SER",
+    "min_distance": 4.266
+  },
+  {
+    "eng_residue": "A282",
+    "eng_resname": "PHE",
+    "bmp9_residue": "B28",
+    "bmp9_resname": "ALA",
+    "min_distance": 3.633
+  },
+  {
+    "eng_residue": "A282",
+    "eng_resname": "PHE",
+    "bmp9_residue": "B83",
+    "bmp9_resname": "SER",
+    "min_distance": 3.988
+  },
+  {
+    "eng_residue": "A285",
+    "eng_resname": "LYS",
+    "bmp9_residue": "B27",
+    "bmp9_resname": "ILE",
+    "min_distance": 2.592
+  },
+  {
+    "eng_residue": "A285",
+    "eng_resname": "LYS",
+    "bmp9_residue": "B28",
+    "bmp9_resname": "ALA",
+    "min_distance": 4.03
+  },
+  {
+    "eng_residue": "A285",
+    "eng_resname": "LYS",
+    "bmp9_residue": "B29",
+    "bmp9_resname": "PRO",
+    "min_distance": 4.288
+  },
+  {
+    "eng_residue": "A285",
+    "eng_resname": "LYS",
+    "bmp9_residue": "B30",
+    "bmp9_resname": "LYS",
+    "min_distance": 3.234
+  },
+  {
+    "eng_residue": "A287",
+    "eng_resname": "ILE",
+    "bmp9_residue": "B27",
+    "bmp9_resname": "ILE",
+    "min_distance": 4.12
+  },
+  {
+    "eng_residue": "A306",
+    "eng_resname": "LEU",
+    "bmp9_residue": "B92",
+    "bmp9_resname": "VAL",
+    "min_distance": 3.6
+  }
+]

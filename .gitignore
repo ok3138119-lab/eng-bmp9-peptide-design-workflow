@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+env.sh
+*.log
+
+# Large external models and tools
+Proteina-Complexa/
+ckpts/
+checkpoints/
+community_models/ckpts/
+community_models/ProteinMPNN/
+community_models/LigandMPNN/
+community_models/colabdesign/
+PFM_data/
+
+# Large downloaded archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.bz2
+
+# AutoDL / temporary data
+.autodl/
+autodl-tmp/
+tmp/
+cache/
+.cache/
+
+# Very large result archives
+outputs/*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db

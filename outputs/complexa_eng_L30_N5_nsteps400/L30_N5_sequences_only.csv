@@ -1,0 +1,6 @@
+candidate_id,pdb_file,binder_chain,binder_length,binder_range,binder_sequence,pdb_basename
+L30_candidate_001,/root/autodl-tmp/workspaces/peptide-design-pipeline/outputs/complexa_eng_L30_N5_nsteps400/pdbs/job_0_n_331_id_0_single_orig0.pdb,B,30,1-30,EVELSIACVNGKCYVLTKSESTRTASYSTF,job_0_n_331_id_0_single_orig0
+L30_candidate_002,/root/autodl-tmp/workspaces/peptide-design-pipeline/outputs/complexa_eng_L30_N5_nsteps400/pdbs/job_0_n_331_id_1_single_orig0.pdb,B,30,1-30,SALIEAANEAKEQGAYAEASMAYGQARNAI,job_0_n_331_id_1_single_orig0
+L30_candidate_003,/root/autodl-tmp/workspaces/peptide-design-pipeline/outputs/complexa_eng_L30_N5_nsteps400/pdbs/job_0_n_331_id_2_single_orig0.pdb,B,30,1-30,QQLRGIIDSILRAIFGNGYNPAFDQPLEDN,job_0_n_331_id_2_single_orig0
+L30_candidate_004,/root/autodl-tmp/workspaces/peptide-design-pipeline/outputs/complexa_eng_L30_N5_nsteps400/pdbs/job_0_n_331_id_3_single_orig0.pdb,B,30,1-30,VQKPAPPTLPPTHGLNDHLFELAGIEDALS,job_0_n_331_id_3_single_orig0
+L30_candidate_005,/root/autodl-tmp/workspaces/peptide-design-pipeline/outputs/complexa_eng_L30_N5_nsteps400/pdbs/job_0_n_331_id_4_single_orig0.pdb,B,30,1-30,SIEETIEYYRKLIYPFRAVIETYSNQCKKL,job_0_n_331_id_4_single_orig0
